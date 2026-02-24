@@ -1,2 +1,5 @@
-claude --resume 选择会话
+claude --resume 选择会话     
 claude --c      继续中断的会话
+
+
+/plan 计划mode
