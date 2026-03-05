@@ -3,3 +3,7 @@ claude --c      继续中断的会话
 
 
 /plan 计划mode
+
+
+
+npx ccusage@latest  查看用量
